@@ -53,3 +53,4 @@ Dokumen ini adalah rencana pengujian penetrasi atau serangan dari Attacker Node 
 - **Hasil yang Diharapkan:** 
   - *Thread pool server* Apache habis terpakai, mengakibatkan situs web menjadi tidak responsif atau mengembalikan pesan *error Gateway Timeout* kepada pengguna sah.
   - Fungsi kontrol dan pemantauan sistem pakan otomatis melalui antarmuka web lumpuh total, menguji seberapa cepat Blue Team menyadari gangguan operasional ini melalui dasbor pemantauan mereka.
+

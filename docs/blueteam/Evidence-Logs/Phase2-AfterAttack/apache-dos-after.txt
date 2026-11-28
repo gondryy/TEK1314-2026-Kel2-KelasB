@@ -1,0 +1,36 @@
+phielloabraham@server:~/evidence$ cat apache-dos-after.txt 
+VirtualHost configuration:
+*:80                   127.0.1.1 (/etc/apache2/sites-enabled/000-default.conf:1)
+ServerRoot: "/etc/apache2"
+Main DocumentRoot: "/var/www/html"
+Main ErrorLog: "/var/log/apache2/error.log"
+Mutex proxy: using_defaults
+Mutex default: dir="/var/run/apache2/" mechanism=default 
+Mutex watchdog-callback: using_defaults
+PidFile: "/var/run/apache2/apache2.pid"
+Define: DUMP_VHOSTS
+Define: DUMP_RUN_CFG
+User: name="www-data" id=33
+Group: name="www-data" id=33
+Server version: Apache/2.4.52 (Ubuntu)
+Server built:   2026-10-08T19:59:46
+ii  libapache2-mod-evasive                 1.10.1-4                                         amd64        evasive module to minimize HTTP DoS or brute force attacks
+<IfModule reqtimeout_module>
+	RequestReadTimeout header=20-40,minrate=500
+	RequestReadTimeout body=10,minrate=500
+</IfModule>
+ evasive20_module (shared)
+● fail2ban.service - Fail2Ban Service
+     Loaded: loaded (/lib/systemd/system/fail2ban.service; enabled; vendor preset: enabled)
+     Active: active (running) since Sat 2026-11-28 09:57:47 UTC; 8min ago
+       Docs: man:fail2ban(1)
+   Main PID: 53942 (fail2ban-server)
+      Tasks: 9 (limit: 1008)
+     Memory: 12.0M
+        CPU: 1.222s
+     CGroup: /system.slice/fail2ban.service
+             └─53942 /usr/bin/python3 /usr/bin/fail2ban-server -xf start
+
+Nov 28 09:57:47 server systemd[1]: Started Fail2Ban Service.
+Nov 28 09:57:48 server fail2ban-server[53942]: Server ready
+

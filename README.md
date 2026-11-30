@@ -27,3 +27,6 @@ Proyek ini mensimulasikan skenario pengujian keamanan dan pemantauan ancaman sib
 3. **Management & Monitoring Zone (`10.30.2.0/24`):**
    * **Security Onion Dashboard (`10.30.2.2`):** Interface khusus Blue Team untuk memantau alert keamanan, memproses data log, dan menganalisis trafik jaringan secara isolated.
    * **Security Onion Sensor (NIC 3 / No IP):** Terhubung ke port mirror router (`G0/3`) untuk menyadap seluruh lalu lintas data antara Kali Linux (`G0/0`) dan IoT Feeder Server (`G0/1`). Sensor ini bertugas mendeteksi aktivitas mencurigakan (seperti *brute force*, *command injection*, atau *malicious payload*) yang ditujukan ke sistem pakan otomatis tanpa mengganggu kinerja operasional server IoT.
+
+#### Video Demonstrasi
+https://ipb.link/demonstrasi-keamanansiber-kelompok2
